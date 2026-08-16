@@ -7,6 +7,8 @@ let passwordFieldTwo = document.getElementById("passwords-two")
 let passwordOne = ""
 let passwordTwo = ""
 
+let generateBtn = document.getElementById('generate-passwords')
+
 function generatePassword() {
     if (passwordFieldOne.textContent === "" && passwordFieldTwo.textContent === "") {
         for (let i = 0; i < 15; i++) {
@@ -24,3 +26,4 @@ function generatePassword() {
     }
 }
 
+generateBtn.addEventListener('click', generatePassword)
